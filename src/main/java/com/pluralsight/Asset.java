@@ -38,4 +38,8 @@ public abstract class Asset {
 
 
     }
+
+    public double getValue() { // Make sure this is exactly 'getValue'
+        return originalCost;
+    }
 }

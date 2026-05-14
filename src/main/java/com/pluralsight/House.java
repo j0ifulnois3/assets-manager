@@ -6,17 +6,26 @@ public class House extends Asset {
     private int squareFoot;
     private int lotSize;
 
-    public House(String description, String dateAcquired, double originalCost) {
+
+    public House(String description, String dateAcquired, double originalCost,
+                 String address, int condition, int squareFoot, int lotSize) {
         super(description, dateAcquired, originalCost);
+        this.address = address;
+        this.condition = condition;
+        this.squareFoot = squareFoot;
+        this.lotSize = lotSize;
     }
 
+
+    @Override
     public double getValue() {
         double pricePerSquareFoot = 0;
 
+
         return (pricePerSquareFoot * squareFoot) + (0.25 * lotSize);
     }
+}
 
-    }
 
 
 
